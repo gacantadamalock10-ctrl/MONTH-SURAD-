@@ -1,0 +1,24 @@
+{
+  "name": "Smart School - School Management System",
+  "short_name": "Smart School",
+  "description": "Modern School Management System Web App and PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%232563eb'/%3E%3Cpath d='M256 120L96 210l160 90 160-90-160-90z' fill='%23ffffff'/%3E%3Cpath d='M140 260v80c0 40 52 70 116 70s116-30 116-70v-80l-116 65-116-65z' fill='%2393c5fd'/%3E%3Ccircle cx='390' cy='220' r='16' fill='%23fbbf24'/%3E%3Cpath d='M390 236v90' stroke='%23fbbf24' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%232563eb'/%3E%3Cpath d='M256 120L96 210l160 90 160-90-160-90z' fill='%23ffffff'/%3E%3Cpath d='M140 260v80c0 40 52 70 116 70s116-30 116-70v-80l-116 65-116-65z' fill='%2393c5fd'/%3E%3Ccircle cx='390' cy='220' r='16' fill='%23fbbf24'/%3E%3Cpath d='M390 236v90' stroke='%23fbbf24' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

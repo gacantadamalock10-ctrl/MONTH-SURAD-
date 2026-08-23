@@ -1,0 +1,8 @@
+{
+  "name": "Smart School",
+  "description": "Comprehensive school management system with PWA support, multi-role dashboards (Admin, Teacher, Student, Parent), attendance tracking, grading, timetables, fee management, Somali/English/Arabic translations, and real-time alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
